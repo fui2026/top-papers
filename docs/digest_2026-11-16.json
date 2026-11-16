@@ -1,0 +1,116 @@
+{
+  "generated": "2026-11-16",
+  "from_date": "2026-11-02",
+  "until_date": "2026-11-16",
+  "total_papers": 343,
+  "categories": [
+    {
+      "category": "top3",
+      "label": "Nature / Science / Cell",
+      "highlights": [
+        {
+          "journal": "Nature",
+          "title": "Transient nuclear softening for zygotic gene activation in mice",
+          "authors": "Masahito Tanaka et al.",
+          "doi": "10.1038/s41586-026-11240-w",
+          "url": "https://doi.org/10.1038/s41586-026-11240-w"
+        },
+        {
+          "journal": "Science",
+          "title": "Ebola vaccine lessons",
+          "authors": "Seth Berkley",
+          "doi": "10.1126/science.aem8493",
+          "url": "https://doi.org/10.1126/science.aem8493"
+        },
+        {
+          "journal": "Cell",
+          "title": "Convergent genomic evolution of human gut bacteria along an industrialization gradient",
+          "authors": "Malte Rühlemann et al.",
+          "doi": "10.1016/j.cell.2026.10.014",
+          "url": "https://doi.org/10.1016/j.cell.2026.10.014"
+        }
+      ]
+    },
+    {
+      "category": "nature_family",
+      "label": "Nature 姉妹誌",
+      "highlights": [
+        {
+          "journal": "Nature Medicine",
+          "title": "Vaccines could be a new frontier in KRAS targeting",
+          "authors": "Hari Venkatesh Pai et al.",
+          "doi": "10.1038/s41591-026-04772-1",
+          "url": "https://doi.org/10.1038/s41591-026-04772-1"
+        },
+        {
+          "journal": "Nature Neuroscience",
+          "title": "Enhancer-targeted CRISPR-A rescues haploinsufficiency and mutant phenotypes in organoid models of autism",
+          "authors": "George T. Chen et al.",
+          "doi": "10.1038/s41593-026-02504-9",
+          "url": "https://doi.org/10.1038/s41593-026-02504-9"
+        },
+        {
+          "journal": "Nature Methods",
+          "title": "PANGEA: an integrated cell atlas across diverse biological contexts enables systematic profiling of multicellular responses in human diseases",
+          "authors": "Seongryong Kim et al.",
+          "doi": "10.1038/s41592-026-03295-4",
+          "url": "https://doi.org/10.1038/s41592-026-03295-4"
+        }
+      ]
+    },
+    {
+      "category": "cell_family",
+      "label": "Cell 姉妹誌",
+      "highlights": [
+        {
+          "journal": "Cell Stem Cell",
+          "title": "Epiblast complementation enables generation of live offspring from pluripotent stem cells",
+          "authors": "Yi Ding et al.",
+          "doi": "10.1016/j.stem.2026.10.010",
+          "url": "https://doi.org/10.1016/j.stem.2026.10.010"
+        },
+        {
+          "journal": "Molecular Cell",
+          "title": "The chromatin context differently impacts prime editors and base editors and controls the fidelity and purity of base editing",
+          "authors": "Qian Wang et al.",
+          "doi": "10.1016/j.molcel.2026.10.012",
+          "url": "https://doi.org/10.1016/j.molcel.2026.10.012"
+        },
+        {
+          "journal": "Cell Reports",
+          "title": "Toward a complete diploid chicken genome",
+          "authors": "Shiyu Fan et al.",
+          "doi": "10.1016/j.celrep.2026.118280",
+          "url": "https://doi.org/10.1016/j.celrep.2026.118280"
+        }
+      ]
+    },
+    {
+      "category": "medical",
+      "label": "医学系トップ",
+      "highlights": [
+        {
+          "journal": "NEJM",
+          "title": "The Unexamined Subsidy — Rethinking Incentives for Outpatient Clinical Preceptors",
+          "authors": "Hannah L. Maxey et al.",
+          "doi": "10.1056/nejmp2611160",
+          "url": "https://doi.org/10.1056/nejmp2611160"
+        },
+        {
+          "journal": "The Lancet",
+          "title": "Evidence and gaps for preventing postpartum haemorrhage – Authors’ reply",
+          "authors": "Adam J Devall et al.",
+          "doi": "10.1016/s0140-6736(26)01981-1",
+          "url": "https://doi.org/10.1016/s0140-6736(26)01981-1"
+        },
+        {
+          "journal": "JAMA",
+          "title": "Once-Weekly Ribupatide for Weight Loss in Adults in China With Overweight or Obesity",
+          "authors": "(Unknown)",
+          "doi": "10.1001/jama.2026.24848",
+          "url": "https://doi.org/10.1001/jama.2026.24848"
+        }
+      ]
+    }
+  ]
+}
