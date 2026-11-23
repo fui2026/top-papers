@@ -1,0 +1,116 @@
+{
+  "generated": "2026-11-23",
+  "from_date": "2026-11-09",
+  "until_date": "2026-11-23",
+  "total_papers": 365,
+  "categories": [
+    {
+      "category": "top3",
+      "label": "Nature / Science / Cell",
+      "highlights": [
+        {
+          "journal": "Nature",
+          "title": "Calcium catalysed nucleophilic fluorination",
+          "authors": "Job J. C. Struijs et al.",
+          "doi": "10.1038/s41586-026-11445-z",
+          "url": "https://doi.org/10.1038/s41586-026-11445-z"
+        },
+        {
+          "journal": "Science",
+          "title": "AI rivals take on one of physics’ hardest math problems",
+          "authors": "Jacklin Kwan",
+          "doi": "10.1126/science.aeo2673",
+          "url": "https://doi.org/10.1126/science.aeo2673"
+        },
+        {
+          "journal": "Cell",
+          "title": "Convergent genomic evolution of human gut bacteria along an industrialization gradient",
+          "authors": "Malte Rühlemann et al.",
+          "doi": "10.1016/j.cell.2026.10.014",
+          "url": "https://doi.org/10.1016/j.cell.2026.10.014"
+        }
+      ]
+    },
+    {
+      "category": "nature_family",
+      "label": "Nature 姉妹誌",
+      "highlights": [
+        {
+          "journal": "Nature Medicine",
+          "title": "Concerns about use of placebo control in clinical trials of Obinutuzumab β for aquaporin-4 antibody positive neuromyelitis optica spectrum disorder",
+          "authors": "Elias S. Sotirchos et al.",
+          "doi": "10.1038/s41591-026-04781-0",
+          "url": "https://doi.org/10.1038/s41591-026-04781-0"
+        },
+        {
+          "journal": "Nature Neuroscience",
+          "title": "Neotenic expansion of adult-born dentate granule cells reconfigures GABAergic inhibition to enhance social memory consolidation",
+          "authors": "Ain Chung et al.",
+          "doi": "10.1038/s41593-026-02503-w",
+          "url": "https://doi.org/10.1038/s41593-026-02503-w"
+        },
+        {
+          "journal": "Nature Methods",
+          "title": "A two-platform blueprint for modeling human brain development",
+          "authors": "Alejandro De Los Angeles et al.",
+          "doi": "10.1038/s41592-026-03327-z",
+          "url": "https://doi.org/10.1038/s41592-026-03327-z"
+        }
+      ]
+    },
+    {
+      "category": "cell_family",
+      "label": "Cell 姉妹誌",
+      "highlights": [
+        {
+          "journal": "Cell Stem Cell",
+          "title": "Organotypic vascularization improves maturation of human stem cell-derived islets and restores normoglycemia in diabetic mice",
+          "authors": "Jingqiang Wang et al.",
+          "doi": "10.1016/j.stem.2026.09.011",
+          "url": "https://doi.org/10.1016/j.stem.2026.09.011"
+        },
+        {
+          "journal": "Molecular Cell",
+          "title": "Condensates increase the frequency of transcription",
+          "authors": "Mikayla Eppert et al.",
+          "doi": "10.1016/j.molcel.2026.10.034",
+          "url": "https://doi.org/10.1016/j.molcel.2026.10.034"
+        },
+        {
+          "journal": "Cell Reports",
+          "title": "Toward a complete diploid chicken genome",
+          "authors": "Shiyu Fan et al.",
+          "doi": "10.1016/j.celrep.2026.118280",
+          "url": "https://doi.org/10.1016/j.celrep.2026.118280"
+        }
+      ]
+    },
+    {
+      "category": "medical",
+      "label": "医学系トップ",
+      "highlights": [
+        {
+          "journal": "NEJM",
+          "title": "Declining Fertility Rates — The Role of Assisted Reproductive Technology",
+          "authors": "Elias M. Dahdouh et al.",
+          "doi": "10.1056/nejmp2611049",
+          "url": "https://doi.org/10.1056/nejmp2611049"
+        },
+        {
+          "journal": "The Lancet",
+          "title": "Evidence and gaps for preventing postpartum haemorrhage – Authors’ reply",
+          "authors": "Adam J Devall et al.",
+          "doi": "10.1016/s0140-6736(26)01981-1",
+          "url": "https://doi.org/10.1016/s0140-6736(26)01981-1"
+        },
+        {
+          "journal": "JAMA",
+          "title": "Delirium During Hospitalization Linked to Long-Term Cognitive Decline",
+          "authors": "Sari Richmond",
+          "doi": "10.1001/jama.2026.24051",
+          "url": "https://doi.org/10.1001/jama.2026.24051"
+        }
+      ]
+    }
+  ]
+}
