@@ -1,0 +1,116 @@
+{
+  "generated": "2026-12-07",
+  "from_date": "2026-11-23",
+  "until_date": "2026-12-07",
+  "total_papers": 383,
+  "categories": [
+    {
+      "category": "top3",
+      "label": "Nature / Science / Cell",
+      "highlights": [
+        {
+          "journal": "Nature",
+          "title": "Photochemical isomerization of alkyl pyridines",
+          "authors": "Colin C. Regli et al.",
+          "doi": "10.1038/s41586-026-11500-9",
+          "url": "https://doi.org/10.1038/s41586-026-11500-9"
+        },
+        {
+          "journal": "Science",
+          "title": "Cooperative nickel catalysis as a unifying strategy for C(sp\n                    <sup>2</sup>\n                    )-C(sp\n                    <sup>3</sup>\n                    ) cross-electrophile coupling",
+          "authors": "Mayukh Majumder et al.",
+          "doi": "10.1126/science.aei5400",
+          "url": "https://doi.org/10.1126/science.aei5400"
+        },
+        {
+          "journal": "Cell",
+          "title": "A BRINP3-derived peptide suppresses food ingestion without taste aversion",
+          "authors": "Jameel Lone et al.",
+          "doi": "10.1016/j.cell.2026.11.004",
+          "url": "https://doi.org/10.1016/j.cell.2026.11.004"
+        }
+      ]
+    },
+    {
+      "category": "nature_family",
+      "label": "Nature 姉妹誌",
+      "highlights": [
+        {
+          "journal": "Nature Medicine",
+          "title": "Don’t leave public health leaders isolated and exposed",
+          "authors": "Olusimbo Ige",
+          "doi": "10.1038/s41591-026-04778-9",
+          "url": "https://doi.org/10.1038/s41591-026-04778-9"
+        },
+        {
+          "journal": "Nature Neuroscience",
+          "title": "Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD",
+          "authors": "Ju Gao et al.",
+          "doi": "10.1038/s41593-026-02516-5",
+          "url": "https://doi.org/10.1038/s41593-026-02516-5"
+        },
+        {
+          "journal": "Nature Methods",
+          "title": "Multiplexed pan-soluble ligandome assaying via OASIS",
+          "authors": "Yi-Hung Lee et al.",
+          "doi": "10.1038/s41592-026-03329-x",
+          "url": "https://doi.org/10.1038/s41592-026-03329-x"
+        }
+      ]
+    },
+    {
+      "category": "cell_family",
+      "label": "Cell 姉妹誌",
+      "highlights": [
+        {
+          "journal": "Cell Stem Cell",
+          "title": "Luminal epithelium remodeling underlies endometrial regeneration during induced menstruation and pregnancy in mice",
+          "authors": "Claire J. Ang et al.",
+          "doi": "10.1016/j.stem.2026.11.005",
+          "url": "https://doi.org/10.1016/j.stem.2026.11.005"
+        },
+        {
+          "journal": "Molecular Cell",
+          "title": "The NADHX epimerase NAXE governs PARP1-DNA retention to maintain poly(ADP-ribosyl)ation homeostasis",
+          "authors": "Yundong Xiong et al.",
+          "doi": "10.1016/j.molcel.2026.10.033",
+          "url": "https://doi.org/10.1016/j.molcel.2026.10.033"
+        },
+        {
+          "journal": "Cell Reports",
+          "title": "PROCR-dependent glutathione production in bone marrow mesenchymal stromal cells confers venetoclax resistance in acute myeloid leukemia",
+          "authors": "Jiayan Zhu et al.",
+          "doi": "10.1016/j.celrep.2026.118388",
+          "url": "https://doi.org/10.1016/j.celrep.2026.118388"
+        }
+      ]
+    },
+    {
+      "category": "medical",
+      "label": "医学系トップ",
+      "highlights": [
+        {
+          "journal": "NEJM",
+          "title": "Beyond a Single Tragedy — Rethinking Postpartum Care in the United States",
+          "authors": "Pervez Sultan",
+          "doi": "10.1056/nejmp2613252",
+          "url": "https://doi.org/10.1056/nejmp2613252"
+        },
+        {
+          "journal": "The Lancet",
+          "title": "Post-osimertinib standard of care for EGFR-mutated non-small-cell lung cancer",
+          "authors": "Olivier Bylicki et al.",
+          "doi": "10.1016/s0140-6736(26)02397-4",
+          "url": "https://doi.org/10.1016/s0140-6736(26)02397-4"
+        },
+        {
+          "journal": "JAMA",
+          "title": "Three Bird Flu Cases and 1 Death Reported in Washington State",
+          "authors": "Sari Richmond",
+          "doi": "10.1001/jama.2026.24056",
+          "url": "https://doi.org/10.1001/jama.2026.24056"
+        }
+      ]
+    }
+  ]
+}
