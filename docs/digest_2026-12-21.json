@@ -1,0 +1,116 @@
+{
+  "generated": "2026-12-21",
+  "from_date": "2026-12-07",
+  "until_date": "2026-12-21",
+  "total_papers": 356,
+  "categories": [
+    {
+      "category": "top3",
+      "label": "Nature / Science / Cell",
+      "highlights": [
+        {
+          "journal": "Nature",
+          "title": "Descriptor-guided coordination engineering for perovskite–CIGS tandems",
+          "authors": "Zhongyang Zhang et al.",
+          "doi": "10.1038/s41586-026-11536-x",
+          "url": "https://doi.org/10.1038/s41586-026-11536-x"
+        },
+        {
+          "journal": "Science",
+          "title": "Cutting curators undermines herbaria",
+          "authors": "Kathleen M. Pryer",
+          "doi": "10.1126/science.aem9341",
+          "url": "https://doi.org/10.1126/science.aem9341"
+        },
+        {
+          "journal": "Cell",
+          "title": "Engineered T cells extensively populate the healthy brain via calibrated signaling",
+          "authors": "William H. Xie et al.",
+          "doi": "10.1016/j.cell.2026.11.019",
+          "url": "https://doi.org/10.1016/j.cell.2026.11.019"
+        }
+      ]
+    },
+    {
+      "category": "nature_family",
+      "label": "Nature 姉妹誌",
+      "highlights": [
+        {
+          "journal": "Nature Medicine",
+          "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
+          "authors": "Franco Locatelli et al.",
+          "doi": "10.1038/s41591-026-04801-z",
+          "url": "https://doi.org/10.1038/s41591-026-04801-z"
+        },
+        {
+          "journal": "Nature Neuroscience",
+          "title": "The path to brain individuality",
+          "authors": "Zhu-Qing Gong et al.",
+          "doi": "10.1038/s41593-026-02538-z",
+          "url": "https://doi.org/10.1038/s41593-026-02538-z"
+        },
+        {
+          "journal": "Nature Methods",
+          "title": "Personalized genome references help identify hidden somatic structural variants",
+          "authors": "(Unknown)",
+          "doi": "10.1038/s41592-026-03379-1",
+          "url": "https://doi.org/10.1038/s41592-026-03379-1"
+        }
+      ]
+    },
+    {
+      "category": "cell_family",
+      "label": "Cell 姉妹誌",
+      "highlights": [
+        {
+          "journal": "Cell Stem Cell",
+          "title": "From preclinical promise to clinical benefit: Rethinking cell therapy trials for spinal cord injury",
+          "authors": "Munehisa Shinozaki et al.",
+          "doi": "10.1016/j.stem.2026.11.013",
+          "url": "https://doi.org/10.1016/j.stem.2026.11.013"
+        },
+        {
+          "journal": "Molecular Cell",
+          "title": "Condensates increase the frequency of transcription",
+          "authors": "Mikayla Eppert et al.",
+          "doi": "10.1016/j.molcel.2026.10.034",
+          "url": "https://doi.org/10.1016/j.molcel.2026.10.034"
+        },
+        {
+          "journal": "Cell Reports",
+          "title": "PROCR-dependent glutathione production in bone marrow mesenchymal stromal cells confers venetoclax resistance in acute myeloid leukemia",
+          "authors": "Jiayan Zhu et al.",
+          "doi": "10.1016/j.celrep.2026.118388",
+          "url": "https://doi.org/10.1016/j.celrep.2026.118388"
+        }
+      ]
+    },
+    {
+      "category": "medical",
+      "label": "医学系トップ",
+      "highlights": [
+        {
+          "journal": "NEJM",
+          "title": "Accelerating Early-Phase Clinical Trials — Lessons from Australia for U.S. Regulatory Reform",
+          "authors": "Edward R. Scheffer Cliff et al.",
+          "doi": "10.1056/nejmp2608888",
+          "url": "https://doi.org/10.1056/nejmp2608888"
+        },
+        {
+          "journal": "The Lancet",
+          "title": "Global adoption of a new universal definition of myocardial infarction",
+          "authors": "Alexander J F Thurston et al.",
+          "doi": "10.1016/s0140-6736(26)02414-1",
+          "url": "https://doi.org/10.1016/s0140-6736(26)02414-1"
+        },
+        {
+          "journal": "JAMA",
+          "title": "FDA Approves Higher-Dose Oral Semaglutide for Type 2 Diabetes",
+          "authors": "Sari Richmond",
+          "doi": "10.1001/jama.2026.26132",
+          "url": "https://doi.org/10.1001/jama.2026.26132"
+        }
+      ]
+    }
+  ]
+}
