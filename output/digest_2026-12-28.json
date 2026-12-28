@@ -1,0 +1,109 @@
+{
+  "generated": "2026-12-28",
+  "from_date": "2026-12-14",
+  "until_date": "2026-12-28",
+  "total_papers": 357,
+  "categories": [
+    {
+      "category": "top3",
+      "label": "Nature / Science / Cell",
+      "highlights": [
+        {
+          "journal": "Science",
+          "title": "Whispers of aftershocks in the seismically prolific San Jacinto Fault Zone, California",
+          "authors": "Valeria Villa et al.",
+          "doi": "10.1126/science.aeh5191",
+          "url": "https://doi.org/10.1126/science.aeh5191"
+        },
+        {
+          "journal": "Cell",
+          "title": "Engineered T cells extensively populate the healthy brain via calibrated signaling",
+          "authors": "William H. Xie et al.",
+          "doi": "10.1016/j.cell.2026.11.019",
+          "url": "https://doi.org/10.1016/j.cell.2026.11.019"
+        }
+      ]
+    },
+    {
+      "category": "nature_family",
+      "label": "Nature 姉妹誌",
+      "highlights": [
+        {
+          "journal": "Nature Medicine",
+          "title": "Exagamglogene autotemcel CRISPR gene editing in transfusion-dependent β-thalassemia: final results of the phase 3 CLIMB THAL-111 trial",
+          "authors": "Franco Locatelli et al.",
+          "doi": "10.1038/s41591-026-04801-z",
+          "url": "https://doi.org/10.1038/s41591-026-04801-z"
+        },
+        {
+          "journal": "Nature Neuroscience",
+          "title": "Schwann cells convert mechanical stress from nerve-invading cancer into pain",
+          "authors": "(Unknown)",
+          "doi": "10.1038/s41593-026-02533-4",
+          "url": "https://doi.org/10.1038/s41593-026-02533-4"
+        },
+        {
+          "journal": "Nature Methods",
+          "title": "mTRACE: modification-enabled tracking of RNA-associated cellular events",
+          "authors": "Fu Wu et al.",
+          "doi": "10.1038/s41592-026-03363-9",
+          "url": "https://doi.org/10.1038/s41592-026-03363-9"
+        }
+      ]
+    },
+    {
+      "category": "cell_family",
+      "label": "Cell 姉妹誌",
+      "highlights": [
+        {
+          "journal": "Cell Stem Cell",
+          "title": "From preclinical promise to clinical benefit: Rethinking cell therapy trials for spinal cord injury",
+          "authors": "Munehisa Shinozaki et al.",
+          "doi": "10.1016/j.stem.2026.11.013",
+          "url": "https://doi.org/10.1016/j.stem.2026.11.013"
+        },
+        {
+          "journal": "Molecular Cell",
+          "title": "The NADHX epimerase NAXE governs PARP1-DNA retention to maintain poly(ADP-ribosyl)ation homeostasis",
+          "authors": "Yundong Xiong et al.",
+          "doi": "10.1016/j.molcel.2026.10.033",
+          "url": "https://doi.org/10.1016/j.molcel.2026.10.033"
+        },
+        {
+          "journal": "Cell Reports",
+          "title": "PROCR-dependent glutathione production in bone marrow mesenchymal stromal cells confers venetoclax resistance in acute myeloid leukemia",
+          "authors": "Jiayan Zhu et al.",
+          "doi": "10.1016/j.celrep.2026.118388",
+          "url": "https://doi.org/10.1016/j.celrep.2026.118388"
+        }
+      ]
+    },
+    {
+      "category": "medical",
+      "label": "医学系トップ",
+      "highlights": [
+        {
+          "journal": "NEJM",
+          "title": "What Isn’t Yours",
+          "authors": "Anna DeForest",
+          "doi": "10.1056/nejmp2606877",
+          "url": "https://doi.org/10.1056/nejmp2606877"
+        },
+        {
+          "journal": "The Lancet",
+          "title": "Repayment for a vein",
+          "authors": "Megha Majumder",
+          "doi": "10.1016/s0140-6736(26)02450-5",
+          "url": "https://doi.org/10.1016/s0140-6736(26)02450-5"
+        },
+        {
+          "journal": "JAMA",
+          "title": "FDA Approves First New Hormone Therapy in Decades for Early-Stage Breast Cancer",
+          "authors": "Sari Richmond",
+          "doi": "10.1001/jama.2026.26139",
+          "url": "https://doi.org/10.1001/jama.2026.26139"
+        }
+      ]
+    }
+  ]
+}
